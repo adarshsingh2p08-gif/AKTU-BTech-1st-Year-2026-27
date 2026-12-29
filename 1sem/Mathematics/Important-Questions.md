@@ -65,6 +65,12 @@ Selected exam-oriented questions, arranged by unit. Answers are provided for the
 
 2. **Define a subspace and apply the subspace test.**
 
+
+   **Answer:** A non-empty subset (W\subseteq V) is a subspace if it is closed under linear combinations. The practical test is: verify (0\in W), and for any (u,v\in W) and scalars (a,b), show
+   \\
+   \boxed{au+bv\in W}.
+   If this holds, (W) is a subspace; otherwise it is not.
+
 3. **Prove that the intersection of two subspaces is a subspace.**
 
    **Answer:** Let (U,W) be subspaces of (V). Since both contain zero, (0\in U\cap W). If (u,v\in U\cap W), they belong to both (U) and (W). For any scalars (a,b), closure of each subspace gives (au+bv\in U) and (au+bv\in W). Hence (au+bv\in U\cap W). Therefore (U\cap W) is a subspace.
