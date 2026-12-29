@@ -1,26 +1,13 @@
-# Calculus & Linear Algebra — YouTube Lectures
+# Calculus & Linear Algebra — One-shot Lectures
 
-> These links were collected from the research notes. I have put Gateway Classes first where a suitable lecture was listed. Please check the title and topic before watching, as links and availability can change.
+Only one Gateway Classes one-shot per unit. Separate topic-wise lectures and alternative teachers have been removed.
+
+| Unit | One-shot | Video |
+|---|---|---|
+| Unit 1 — Calculus | Gulshan Sir (1 Dec 2026) | https://www.youtube.com/watch?v=y4KSp-W0Uqc |
+| Unit 2 — Multiple Integrals | Gulshan Sir (4 Dec 2026) | https://www.youtube.com/watch?v=JQI8DREXygA |
+| Unit 3 — Vector Calculus | Gulshan Sir (7 Dec 2026) | https://www.youtube.com/watch?v=p_LCSpgRdxU |
+| Unit 4 — Matrices | Gulshan Sir (22 Nov 2026) | https://www.youtube.com/watch?v=xYZE7FJTTPg |
+| Unit 5 — Vector Space | Gulshan Sir (27 Nov 2026) | https://www.youtube.com/watch?v=I5KENyrhkIw |
 
 [Full syllabus and research notes](../Research/AKTU-2026-27-Syllabus-and-YouTube-Research.md)
-
-## Lecture links
-
-| Unit & Topic                               | Exact Video Title                                                                                      | Direct YouTube URL                             | Channel / Teacher                   | Upload Date | Duration   | Source          | Format         |
-| ------------------------------------------ | ------------------------------------------------------------------------------------------------------ | ---------------------------------------------- | ----------------------------------- | ----------- | ---------- | --------------- | -------------- |
-| Overview: Strategy & schedule              | Preparation Strategy 2026-27🔥 Applied Mathematics-I  \|  Live One Shot Schedule ? by Gulshan Sir AKTU | https://www.youtube.com/watch?v=aeMNQjT6qaM  | GateWay Classes / Gulshan Sir       | 2026-11-22  | 23m 36s    | Gateway Classes | Strategy       |
-| Overview: Syllabus                         | Calculus & Linear Algebra Syllabus 2026 Explained \| Complete Unit-Wise Syllabus for All Branches      | https://www.youtube.com/watch?v=ylccm1r2Vs0  | BTech Wallah / Kavindra Krishna Sir | 2026-08-29  | 8m 34s     | Alternative     | Syllabus intro |
-| Unit 1: All topics                         | Calculus \| ONE SHOT Revision 🔥 \| Applied Mathematics-I \| AKTU B.Tech \| Gulshan Sir                | https://www.youtube.com/watch?v=y4KSp-W0Uqc  | GateWay Classes / Gulshan Sir       | 2026-12-01  | 5h 4m 15s  | Gateway Classes | One-shot       |
-| Unit 1: Lecture 1                          | Unit-1 Calculus Applied Mathematics-1 Lec-1I by Gulshan Sir Gateway Classes I AKTU                     | https://www.youtube.com/watch?v=eJ2pUm8TVKo  | GateWay Classes / Gulshan Sir       | 2026-08-14  | 1h 17m 4s  | Gateway Classes | Full lecture   |
-| Unit 1: Differential Calculus              | Applied Maths-1 Calculus / Differential Calculus  \| By Gulshan Sir Gateway Classes AKTU               | https://www.youtube.com/watch?v=pht5uryFfUQ  | GateWay Classes / Gulshan Sir       | 2026-09-10  | 1h 1m 32s  | Gateway Classes | Full lecture   |
-| Unit 1: Euler's theorem                    | Partial Differentiation - Euler's Theorem for Homogeneous Function                                     | https://www.youtube.com/watch?v=bTs7ncA_AtY  | Dr.Gajendra Purohit                 | 2018-12-11  | 18m 31s    | Alternative     | Full lecture   |
-| Unit 1: Jacobians (examples)               | Differential Calculus \| Jacobian Example and Question \| By GP Sir                                    | https://www.youtube.com/watch?v=Th_oKIMl94Q  | Dr.Gajendra Purohit                 | 2024-01-09  | 17m 38s    | Alternative     | Full lecture   |
-| Unit 1: Jacobians & properties             | Jacobian, Jacobian Transformation, Jacobian Method, Differential Calculus                              | https://www.youtube.com/watch?v=YXmeH1yevkk  | Dr.Gajendra Purohit                 | 2019-01-11  | 16m 5s     | Alternative     | Full lecture   |
-| Unit 2: All topics                         | Multiple Integrals \| ONE SHOT Revision 🔥 \| Applied Mathematics-I \| AKTU B.Tech \| Gulshan Sir      | https://www.youtube.com/watch?v=JQI8DREXygA  | GateWay Classes / Gulshan Sir       | 2026-12-04  | 4h 3m 30s  | Gateway Classes | One-shot       |
-| Unit 3: All topics                         | Vector Calculus  \| ONE SHOT Revision 🔥 \| Applied Mathematics-I \| AKTU B.Tech \| Gulshan Sir        | https://www.youtube.com/watch?v=p_LCSpgRdxU  | GateWay Classes / Gulshan Sir       | 2026-12-07  | 4h 26m 6s  | Gateway Classes | One-shot       |
-| Unit 3: All topics (earlier 2026 backup)   | Maths-1 \| Unit-5 \| Vector Calculus 📐 \| One Shot 🔥 \| by Gulshan Sir \| Gateway Classes !          | https://www.youtube.com/watch?v=jGJ8J4Hs8AA  | GateWay Classes / Gulshan Sir       | 2026-01-12  | 4h 34m 0s  | Gateway Classes | One-shot       |
-| Unit 4: All topics (incl. CSE extras)      | Matrices \| ONE SHOT Revision 🔥 \| Applied Mathematics-I \| AKTU B.Tech \| Gulshan Sir                | https://www.youtube.com/watch?v=xYZE7FJTTPg  | GateWay Classes / Gulshan Sir       | 2026-11-22  | 4h 30m 42s | Gateway Classes | One-shot       |
-| Unit 4: Matrices (2025 backup)             | UNIT-1 I Matrices ONE SHOT Maths by Gulshan Sir I Gateway Classes I AKTU                               | https://www.youtube.com/watch?v=\_G9deLSUhts | GateWay Classes / Gulshan Sir       | 2025-01-26  | 4h 28m 54s | Gateway Classes | One-shot       |
-| Unit 5: All CSE topics (skip non-CSE part) | Vector Space \| ONE SHOT Revision 🔥 \| Applied Mathematics-I \| AKTU B.Tech \| Gulshan Sir            | https://www.youtube.com/watch?v=I5KENyrhkIw  | GateWay Classes / Gulshan Sir       | 2026-11-27  | 3h 50m 18s | Gateway Classes | One-shot       |
-| Unit 5: Vector space axioms & examples     | Vector Space \| Linear Algebra \| Concept & Examples \| By GP Sir                                      | https://www.youtube.com/watch?v=qqLwi27BJSA  | Dr.Gajendra Purohit                 | 2025-02-26  | 27m 14s    | Alternative     | Full lecture   |
-
