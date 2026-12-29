@@ -1,24 +1,24 @@
-# AKTU C — Important Programs
+# AKTU C — Syllabus-Based Important Programs
 
-**Priority list based on the older-paper review shared for practice.** The 2026–27 paper is not available, so these are informed priorities, not predictions or guarantees.
+This list contains practice programs mapped directly to the topics in the Programming Languages syllabus. Unlisted problem types (such as star patterns, prime-number problems, leap years, palindrome numbers, sorting and matrix multiplication) are intentionally excluded because they are not specified in the syllabus.
 
-## Must Do
+## Core practice list
 
-| Rank | Program / question | Existing file | What to practise |
-|---:|---|---|---|
-| 1 | Star pattern | [29_star_pattern.c](C/29_star_pattern.c) | Increasing triangle **and** increasing-then-decreasing (4 rows up, then down) pattern. |
-| 2 | Fibonacci using recursion | [32_recursive_fibonacci.c](C/32_recursive_fibonacci.c) | Current file returns one term. Practise printing the first `n` terms using a loop that calls `fib(i)`. |
-| 3 | Prime number | [20_prime_check.c](C/20_prime_check.c) | Check one number; also practise printing primes in a range using [21_primes_in_range.c](C/21_primes_in_range.c). |
-| 4 | Largest of three numbers | [06_largest_of_three.c](C/06_largest_of_three.c) | Handle equal values too. Practise extending the logic to four numbers. |
-| 5 | Swap two numbers | [03_swap_numbers.c](C/03_swap_numbers.c), [47_swap_using_pointers.c](C/47_swap_using_pointers.c) | Swap with a temporary variable, without one, and through pointers. |
-| 6 | Factorial using recursion | [31_recursive_factorial.c](C/31_recursive_factorial.c) | Understand the base case and recursive call. |
-| 7 | Largest array element using a function | [35_array_max_min.c](C/35_array_max_min.c) | Current file finds maximum and minimum in `main`; practise moving the maximum calculation into a user-defined function. |
-| 8 | Write multiple lines to a file | [20_file_handling.c](C/20_file_handling.c) | Current file writes one line and reads lines with `fgets`; practise writing several lines using a loop. |
-| 9 | Leap year | [10_leap_year.c](C/10_leap_year.c) | Memorise the divisible-by-400 / divisible-by-4-but-not-100 condition. |
-| 10 | Palindrome number | [14_reverse_palindrome.c](C/14_reverse_palindrome.c) | Reverse the number and compare it with the original. |
+| Priority | Syllabus topic | Programs to practise |
+|---:|---|---|
+| 1 | C basics: input/output, data types, operators and expressions | Read two values and perform arithmetic operations; demonstrate type conversion and simple expressions. |
+| 2 | Decision making | Use `if/else` to find the greater of two numbers and classify a number as positive, negative or zero. |
+| 3 | Loops | Print a number sequence and multiplication table; calculate the sum of the first `n` natural numbers. |
+| 4 | Functions and call by value | Write a function that accepts values, performs a calculation and returns the result. |
+| 5 | Recursion | Factorial and Fibonacci — both are explicitly mentioned as simple recursion examples. |
+| 6 | 1D arrays | Input/output and traversal; calculate maximum, minimum, sum and average. |
+| 7 | Strings | Practise `strlen`, `strcpy` and `strcmp`, along with basic string input/output using the syllabus-listed `gets`/`puts` topic. |
+| 8 | Pointers | Demonstrate address-of (`&`), pointer declaration and storing/accessing an address through a pointer variable. |
+| 9 | Structures | Define a structure, store member values and display them. |
+| 10 | File handling | Open a text file, write data, read it back and close the file. |
 
-## Important note
+## Scope
 
-Bubble sort and matrix multiplication are not included in this priority list because they are not named in the syllabus topics reviewed. Do not spend time on them unless your teacher specifically assigns them.
-
-These priorities came from a review of older papers, including the 2023–24 paper. The 2025 and other older-paper references were not all independently checked in full. Treat this as a revision order, not an official AKTU prediction. For practical exams, your lab manual and teacher's instructions take priority.
+- Focus on the listed syllabus concepts and their direct practice programs.
+- Do not prioritise star patterns, prime checks/ranges, leap-year checks, palindrome-number problems, bubble sort or matrix multiplication; these are not specified in the syllabus document currently in this repository.
+- The syllabus document itself says to confirm the final stream-specific syllabus and amendments on the AKTU official portal. Follow any later official update or teacher/lab-manual instruction.
