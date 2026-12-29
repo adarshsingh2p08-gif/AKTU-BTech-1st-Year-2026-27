@@ -1,6 +1,6 @@
-# Professional Communication & Technical Writing — Important Questions with Answers
+# Professional Communication & Technical Writing — Important Questions
 
-Selected exam-oriented questions with concise model answers, arranged by unit. These are practice priorities, not verified PYQs. For drafting questions, follow the format prescribed by your course/teacher.
+Selected exam-oriented questions, arranged by unit. Answers are provided for theory questions; numerical answers are intentionally omitted. These are practice priorities, not verified PYQs. For drafting questions, follow the format prescribed by your course/teacher.
 
 ## Unit 1
 
