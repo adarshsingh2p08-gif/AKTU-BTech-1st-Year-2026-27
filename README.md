@@ -18,17 +18,26 @@ A structured, student-maintained collection of **free learning resources** for t
 Each subject folder is intended to contain:
 
 - `Syllabus.md` — unit-wise syllabus and checklist
-- `Lectures.md` — free lecture links, including Gateway Classes where available
+- `Lectures.md` — direct YouTube links, organized by unit and topic
 - `Notes/` — original notes and concise explanations
 - `Revision.md` — formulas, key concepts, and last-minute revision
 - `PYQs.md` — previous-year questions and practice questions
 
 The `One-Shots/` folder will collect subject-wise one-shot lecture links.
 
+## YouTube resource policy
+
+- Prefer free Gateway Classes lectures when a relevant lecture is available.
+- For every topic, check YouTube for the **latest relevant upload** and record its direct video or playlist URL.
+- Include the channel name, upload date (when visible), topic/unit, and whether it is a full lecture or one-shot.
+- Do not select a video solely because it is newest: it must actually match the AKTU topic and be useful.
+- If Gateway Classes has no suitable free lecture, add the best relevant free alternative and label its channel clearly.
+- Recheck links when updating the resource index; do not invent or guess video URLs.
+
 ## Resource policy
 
-This repository should link to publicly available resources and contain original notes or materials we have permission to share. Do not upload paid, restricted, or copyrighted lecture videos/files.
+This repository links to publicly available resources and contains original notes or materials we have permission to share. Do not upload paid, restricted, or copyrighted lecture videos/files.
 
 ## Contributions
 
-Keep links organized by subject and unit. Add the source/channel name and, where possible, the relevant unit or topic beside every lecture link.
+Keep resources organized by subject and unit. Add the source/channel name and, where possible, the upload date beside every lecture link.
