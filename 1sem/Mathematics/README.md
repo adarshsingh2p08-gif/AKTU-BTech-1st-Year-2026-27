@@ -1,8 +1,10 @@
 # Calculus & Linear Algebra
 
-- [Syllabus checklist](Syllabus.md)
-- [YouTube lecture index](Lectures.md)
-- [Revision and formulas](Revision.md)
-- [PYQs and practice](PYQs.md)
+Useful links for this subject:
 
-Lecture selection: latest topic-matched free Gateway Classes upload first; otherwise a clearly labelled free alternative.
+- [Unit-wise syllabus](Syllabus.md)
+- [YouTube lectures](Lectures.md)
+- [Revision and formulas](Revision.md)
+- [PYQs and practice questions](PYQs.md)
+
+The lecture list starts with free Gateway Classes videos where they match the topic. A few alternative explanations are included for topics that may need another approach.
