@@ -17,11 +17,8 @@
 | 9 | Leap year | [10_leap_year.c](C/10_leap_year.c) | Memorise the divisible-by-400 / divisible-by-4-but-not-100 condition. |
 | 10 | Palindrome number | [14_reverse_palindrome.c](C/14_reverse_palindrome.c) | Reverse the number and compare it with the original. |
 
-## After the Top 10
-
-- **Bubble sort:** [38_sort_array.c](C/38_sort_array.c) — practise the algorithm and dry-run.
-- **Matrix multiplication:** lower priority based on the syllabus review; do it only if your teacher includes 2D arrays/matrices.
-
 ## Important note
+
+Bubble sort and matrix multiplication are not included in this priority list because they are not named in the syllabus topics reviewed. Do not spend time on them unless your teacher specifically assigns them.
 
 These priorities came from a review of older papers, including the 2023–24 paper. The 2025 and other older-paper references were not all independently checked in full. Treat this as a revision order, not an official AKTU prediction. For practical exams, your lab manual and teacher's instructions take priority.
