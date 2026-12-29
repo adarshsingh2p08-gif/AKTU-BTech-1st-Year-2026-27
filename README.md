@@ -31,7 +31,7 @@ The `One-Shots/` folder will collect subject-wise one-shot lecture links.
 - For every topic, check YouTube for the **latest relevant upload** and record its direct video or playlist URL.
 - Include the channel name, upload date (when visible), topic/unit, and whether it is a full lecture or one-shot.
 - Do not select a video solely because it is newest: it must actually match the AKTU topic and be useful.
-- If Gateway Classes has no suitable free lecture, add the best relevant free alternative and label its channel clearly.
+- If Gateway Classes has no suitable free lecture, use a reputed subject specialist/established educator (for example, Dr. Anuj Kumar / Fearless Innocent Math for Engineering Mathematics, or a well-regarded subject faculty such as Vaibhav Jain for Electronics). Verify the teacher's subject expertise, topic match, syllabus relevance and video quality; label the channel/teacher clearly. Do not choose a random channel just because its upload is newer.
 - Recheck links when updating the resource index; do not invent or guess video URLs.
 
 ## Resource policy
