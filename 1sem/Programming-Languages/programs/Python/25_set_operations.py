@@ -1,0 +1,5 @@
+a = set(map(int, input("Enter first set values: ").split()))
+b = set(map(int, input("Enter second set values: ").split()))
+print("Union:", a | b)
+print("Intersection:", a & b)
+print("Difference (A-B):", a - b)
