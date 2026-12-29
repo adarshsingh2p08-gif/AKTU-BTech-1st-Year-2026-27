@@ -1,6 +1,6 @@
-# Fundamentals of Electronics Engineering — Important Questions with Answers
+# Fundamentals of Electronics Engineering — Important Questions
 
-Selected exam-oriented questions with concise model answers, arranged by unit. These are practice priorities, not verified PYQs. Draw labelled circuits and waveforms wherever asked.
+Selected exam-oriented questions, arranged by unit. Answers are provided for theory questions; numerical answers are intentionally omitted. These are practice priorities, not verified PYQs. Draw labelled circuits and waveforms wherever asked.
 
 ## Unit 1
 
@@ -83,17 +83,9 @@ Selected exam-oriented questions with concise model answers, arranged by unit. T
 
 4. **Solve op-amp output numericals and design a weighted summer.**
 
-   **Answer:** Identify the circuit configuration and use the ideal-op-amp rules: input currents are zero and, under negative feedback, (V_+=V_-). For an inverting weighted summer,
-   \[
-   V_o=-R_f\sum_i\frac{V_i}{R_i}.
-   \]
-   Choose each (R_i) to set the required weight (R_f/R_i). Check resistor values, output polarity and supply-voltage limits.
-
 ## Unit 4
 
 1. **Convert numbers between binary, decimal and hexadecimal.**
-
-   **Answer:** Decimal to binary: repeatedly divide by 2 and read remainders upward. Binary to decimal: multiply each bit by its positional power of 2 and add. Binary to hexadecimal: group bits into sets of four from the binary point and replace each group with its hexadecimal digit (0000=0 through 1111=F). For example, (25_{10}=11001_2=19_{16}).
 
 2. **Realise gates using only NAND/NOR and verify De Morgan’s theorems.**
 
@@ -105,8 +97,6 @@ Selected exam-oriented questions with concise model answers, arranged by unit. T
    Verify by comparing both sides for all four input combinations.
 
 3. **Simplify Boolean expressions using a 4-variable K-map.**
-
-   **Answer:** A four-variable K-map has 16 cells arranged in Gray-code order. Enter 1s for the given minterms (and use don’t-cares if provided). Group adjacent 1s in rectangles of size 1, 2, 4, 8 or 16, using the largest possible groups and wrap-around adjacency. Each group gives a product term containing only variables that remain constant. OR the terms to obtain the simplified SOP expression.
 
 4. **Design half adders, full adders and explain a 4:1 multiplexer.**
 
@@ -124,12 +114,6 @@ Selected exam-oriented questions with concise model answers, arranged by unit. T
    **Answer:** A microcontroller integrates a CPU, program memory, data memory, timers/counters, serial interfaces, clock/reset circuitry and input/output ports on one chip. GPIO pins can be configured as digital inputs or outputs. An input reads an external logic level; an output drives a logic level to control devices. Draw the blocks connected through internal buses and label the GPIO port.
 
 2. **Explain digital-ramp and flash ADCs; calculate ADC resolution.**
-
-   **Answer:** A digital-ramp ADC uses a counter, DAC and comparator. The counter increments until the DAC output reaches the input; the count is the digital result. A flash ADC uses (2^n-1) comparators for an (n)-bit conversion and is very fast but needs many comparators. Approximate step size (resolution) is
-   \[
-   \boxed{\text{LSB size}=\frac{V_{ref}}{2^n}}
-   \]
-   for a unipolar (n)-bit ADC over a range (0\) to (V_{ref}).
 
 3. **Compare UART, SPI and I2C.**
 
