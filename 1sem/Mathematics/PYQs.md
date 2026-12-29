@@ -1,26 +1,14 @@
-# Calculus & Linear Algebra — PYQs & Practice
+# Calculus & Linear Algebra — PYQs
 
-## Important status
+**Current course code:** AAS103D
 
-No official AKTU end-semester PYQs for the new 2026–27 course code **AAS103D** are available yet in the supplied research. Do not label model papers or teacher-made question banks as official PYQs.
+No official end-semester paper for the 2026–27 syllabus is available yet. Previous-scheme BAS103 papers are useful for overlapping Calculus, Matrices and Vector Calculus topics.
 
-## Previous-scheme paper mapping
+## Previous-scheme papers
 
-- **Current code:** AAS103D
-- **Closest older codes:** BAS103 / KAS103 / KAS103T
-- **Overlap:** Units 1–3 and much of Unit 4 overlap; Unit 5 (Vector Spaces) is new. Gauss-Seidel/stability may not match old papers.
+- [Engineering Mathematics-I — BAS103 — 2024–25 (PDF)](https://www.aktuonline.com/papers/btech-1-sem-engineering-mathematics-1-bas103-mar-2025.pdf)
+- [Engineering Mathematics-I — BAS103 — 2022–23 (PDF)](https://www.aktuonline.com/papers/btech-1-sem-engineering-mathematics-1-bas-103-2023.pdf)
 
-Older papers can be used only for the overlapping topics. Always compare each question with the current unit-wise syllabus before practising.
+**Syllabus note:** The current Vector Spaces unit is new. Do not assume old papers cover it completely.
 
-## Authentic old-scheme paper archives
-
-- [AcademicArk — AKTU 1st Year PYQs (2018–19 to 2025–26)](https://academicark.in/aktu-btech-1st-year-pyq/)
-- [Safa Tech Hub — 2025–26 Semester 1 scanned papers](https://safatechhub.in/btech-pyq/2025-26/semester-1/index.html)
-- [NotesHub — AKTU papers by course code](https://adityaraj3136.github.io/pyq/)
-- [AKTU Online — 1st Year PYQ archive](https://aktuonline.in/study/btech-pyqs-1st-year-subjects.html)
-
-## Practice rule
-
-Questions created for revision will be labelled **Practice / Model Questions**, never official PYQs. The repository will add verified year/session labels when actual papers are available.
-
-[Full research and mapping notes](../Research/AKTU-2026-27-Syllabus-and-YouTube-Research.md)
+[Full syllabus and resource research](../Research/AKTU-2026-27-Syllabus-and-YouTube-Research.md)
