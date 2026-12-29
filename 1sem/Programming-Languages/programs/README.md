@@ -3,6 +3,8 @@
 Standalone practice programs for the Programming Languages syllabus. Files are grouped by language only, not by unit.
 
 ## C
+
+[**AKTU Important C Programs — Top 10 priority list**](IMPORTANT_PROGRAMS.md)
 Practise input/output, expressions, type conversion, conditions, loops, functions and call by value, recursion, arrays, strings, pointers, structures and file handling.
 
 ## Python
