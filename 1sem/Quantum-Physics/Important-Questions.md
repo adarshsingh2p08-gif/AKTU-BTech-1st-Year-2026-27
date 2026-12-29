@@ -1,6 +1,6 @@
-# Quantum Physics & Applications — Important Questions with Answers
+# Quantum Physics & Applications — Important Questions
 
-Selected exam-oriented questions with concise model answers, arranged by unit. These are practice priorities, not verified PYQs. For derivations, write the steps and final boxed result in the exam.
+Selected exam-oriented questions, arranged by unit. Answers are provided for theory questions; numerical answers are intentionally omitted. These are practice priorities, not verified PYQs. For derivations, write the steps and final boxed result in the exam.
 
 ## Unit 1
 
@@ -38,14 +38,6 @@ Selected exam-oriented questions with concise model answers, arranged by unit. T
    The wavefunction’s modulus squared gives probability density.
 
 5. **Solve the particle in a one-dimensional box.**
-
-   **Answer:** For an infinite well from (x=0) to (x=L), the potential is zero inside and infinite outside. Applying (\psi(0)=\psi(L)=0) to the Schrödinger equation gives
-   \[
-   \psi_n(x)=\sqrt{\frac{2}{L}}\sin\frac{n\pi x}{L},\qquad
-   E_n=\frac{n^2\pi^2\hbar^2}{2mL^2}
-   =\frac{n^2h^2}{8mL^2}
-   \]
-   where (n=1,2,3,\ldots). Energy is quantised and the ground-state energy is non-zero.
 
 ## Unit 2
 
