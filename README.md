@@ -1,51 +1,37 @@
-# AKTU B.Tech CSE — 1st Year (2026–27)
+# AKTU B.Tech CSE — First Year (2026–27)
 
-A structured, student-maintained collection of **free learning resources** for the AKTU B.Tech 1st Year CSE syllabus.
+A student-made collection of syllabus details, free lectures and study material for first-year CSE students at AKTU.
 
 ## Semester 1
 
-| Subject | Resource folder |
+| Subject | Resources |
 |---|---|
-| Quantum Physics & Applications | [Quantum-Physics](1sem/Quantum-Physics/) |
-| Calculus & Linear Algebra | [Mathematics](1sem/Mathematics/) |
-| Fundamentals of Electronics Engineering | [Electronics](1sem/Electronics/) |
-| Programming Languages | [Programming-Languages](1sem/Programming-Languages/) |
-| Professional Communication & Technical Writing | [Professional-Communication](1sem/Professional-Communication/) |
-| Introduction to AI & Prompt Engineering | [Introduction-to-AI](1sem/Introduction-to-AI/) |
+| Quantum Physics & Applications | [Open folder](1sem/Quantum-Physics/) |
+| Calculus & Linear Algebra | [Open folder](1sem/Mathematics/) |
+| Fundamentals of Electronics Engineering | [Open folder](1sem/Electronics/) |
+| Programming Languages | [Open folder](1sem/Programming-Languages/) |
+| Professional Communication & Technical Writing | [Open folder](1sem/Professional-Communication/) |
+| Introduction to AI & Prompt Engineering | [Open folder](1sem/Introduction-to-AI/) |
 
-## How resources are organized
+## What's inside each subject folder?
 
-Each subject folder is intended to contain:
+- `Syllabus.md` — topics arranged unit-wise
+- `Lectures.md` — useful YouTube lectures for the units
+- `Revision.md` — quick revision material
+- `PYQs.md` — previous-year paper links and practice questions
 
-- `Syllabus.md` — unit-wise syllabus and checklist
-- `Lectures.md` — direct YouTube links, organized by unit and topic
-- `Notes/` — original notes and concise explanations
-- `Revision.md` — formulas, key concepts, and last-minute revision
-- `PYQs.md` — previous-year questions and practice questions
+## A note about lectures
 
-The `One-Shots/` folder will collect subject-wise one-shot lecture links.
+I have put free Gateway Classes lectures first wherever a suitable video was listed. Other teachers' videos are included where they help with a particular topic. Check the video title and topic before starting; a newer upload is not automatically a better match.
 
-## YouTube resource policy
+Links and upload dates can change, so please report any broken link or mismatch.
 
-- Prefer free Gateway Classes lectures when a relevant lecture is available.
-- For every topic, check YouTube for the **latest relevant upload** and record its direct video or playlist URL.
-- Include the channel name, upload date (when visible), topic/unit, and whether it is a full lecture or one-shot.
-- Do not select a video solely because it is newest: it must actually match the AKTU topic and be useful.
-- If Gateway Classes has no suitable free lecture, use a reputed subject specialist/established educator (for example, Dr. Anuj Kumar / Fearless Innocent Math for Engineering Mathematics, or a well-regarded subject faculty such as Vaibhav Jain for Electronics). Verify the teacher's subject expertise, topic match, syllabus relevance and video quality; label the channel/teacher clearly. Do not choose a random channel just because its upload is newer.
-- Recheck links when updating the resource index; do not invent or guess video URLs.
+## About the syllabus and PYQs
 
-## Resource policy
+The subject folders contain the unit-wise syllabus collected for the 2026–27 session. The [research notes](1sem/Research/AKTU-2026-27-Syllabus-and-YouTube-Research.md) keep the source material and links together. Please use AKTU's [official syllabus page](https://aktu.ac.in/syllabus.html) to check for any later changes.
 
-This repository links to publicly available resources and contains original notes or materials we have permission to share. Do not upload paid, restricted, or copyrighted lecture videos/files.
+Since this is a new scheme, papers for these exact course codes may not be available yet. Older-scheme papers are linked separately and should only be used for topics that overlap.
 
 ## Contributions
 
-Keep resources organized by subject and unit. Add the source/channel name and, where possible, the upload date beside every lecture link.
-
-## 2026–27 syllabus and lecture research
-
-The detailed unit-wise syllabus, Gateway Classes one-shots, alternative teacher resources, official syllabus links, and old-scheme PYQ mapping are collected here:
-
-- [Complete 2026–27 syllabus & YouTube research](1sem/Research/AKTU-2026-27-Syllabus-and-YouTube-Research.md)
-
-Each subject folder also has its own updated `Syllabus.md`, `Lectures.md`, and `PYQs.md`. The research file was supplied via Gemini; video links and metadata should be checked against YouTube, and the AKTU portal remains authoritative for syllabus amendments.
+Found a useful free lecture, a broken link or a syllabus correction? Feel free to open an issue or suggest an update. Please don't upload paid or copyrighted lecture files.
