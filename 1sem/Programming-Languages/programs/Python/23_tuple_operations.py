@@ -1,0 +1,5 @@
+values = (10, 20, 30, 20, 40)
+print("Tuple:", values)
+print("Length:", len(values))
+print("Count of 20:", values.count(20))
+print("Index of 30:", values.index(30))
