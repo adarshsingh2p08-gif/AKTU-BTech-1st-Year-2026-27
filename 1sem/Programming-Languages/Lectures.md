@@ -1,10 +1,10 @@
 # Programming Languages — YouTube Lectures
 
-> Links and metadata are transcribed from the supplied Gemini research. Check current availability and exact topic coverage before relying on a video. Gateway Classes is listed first where available.
+> These links were collected from the research notes. I have put Gateway Classes first where a suitable lecture was listed. Please check the title and topic before watching, as links and availability can change.
 
 [Full syllabus and research notes](../Research/AKTU-2026-27-Syllabus-and-YouTube-Research.md)
 
-**Verified YouTube Lectures**
+## Lecture links
 
 | Unit & Topic                                       | Exact Video Title                                                                                  | Direct YouTube URL                            | Channel / Teacher                    | Upload Date | Duration   | Source          | Format         |
 | -------------------------------------------------- | -------------------------------------------------------------------------------------------------- | --------------------------------------------- | ------------------------------------ | ----------- | ---------- | --------------- | -------------- |
