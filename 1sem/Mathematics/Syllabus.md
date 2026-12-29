@@ -1,13 +1,17 @@
-# Calculus & Linear Algebra — Syllabus Checklist
+# Calculus & Linear Algebra — 2026–27 Syllabus
 
-Copy the exact unit-wise wording from the official AKTU 2026–27 syllabus before treating this checklist as exhaustive.
+> Unit-wise topics transcribed from the supplied research. Confirm the final stream-specific syllabus and any amendments on the [AKTU official syllabus portal](https://aktu.ac.in/syllabus.html).
 
-## Topic tracker
-- [ ] Differential calculus
-- [ ] Integral calculus
-- [ ] Matrices and determinants
-- [ ] Rank and system of linear equations
-- [ ] Eigenvalues and eigenvectors
-- [ ] Vector spaces and subspaces
-- [ ] Linear transformations (if prescribed)
+[Full research source and references](../Research/AKTU-2026-27-Syllabus-and-YouTube-Research.md)
+
+**Unit-Wise Syllabus**
+
+| Unit   | Title                        | Official Topics                                                                                                                                                                                                                                                                                                                                                                                                          |
+| ------ | ---------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Unit 1 | Calculus                     | Limits, continuity and differentiability of functions of two variables, partial derivatives, composite functions, total derivative, Euler's theorem for homogeneous functions, change of variables, expansion for functions of two variables, Jacobians and properties (without proof), maxima & minima (Lagrange's multipliers where shown in course notes), approximation of errors; AI/cloud/ML applications [1.3.1]. |
+| Unit 2 | Multiple Integrals           | Double and triple integrals, change of order of integration, change of variables (double integral), Beta and Gamma functions and properties, Dirichlet's integral, applications to area and volume; image processing/probability applications [1.3.1].                                                                                                                                                                   |
+| Unit 3 | Vector Calculus              | Scalar and vector point functions, gradient, directional derivatives, divergence and curl (solenoidal and irrotational vectors), integration of vectors, Stokes' theorem and Gauss divergence theorem (without proof); AI/robotics/graphics applications [1.3.1].                                                                                                                                                        |
+| Unit 4 | Matrices                     | Introduction, complex matrices (Hermitian, skew-Hermitian, unitary), elementary transformations, inverse by E-transformation, rank by echelon form, system of linear equations by Gauss elimination and Gauss-Seidel iterative method, eigenvalues & eigenvectors, similarity transformation, diagonalization, stability interpretation; PCA/graphics/coding applications [1.3.1].                                       |
+| Unit 5 | Introduction to Vector Space | Definition of field, vector spaces and basic properties, subspaces, linear dependence and independence of vectors, basis and dimension; data modeling/compression/signal processing applications [1.3.1].                                                                                                                                                                                                                |
+
 
