@@ -1,6 +1,9 @@
-# Semester 1 — AKTU B.Tech CSE (2026–27)
+# Semester 1
+
+These are the six subjects in the first-semester AKTU B.Tech CSE course.
 
 ## Subjects
+
 1. [Quantum Physics & Applications](Quantum-Physics/README.md)
 2. [Calculus & Linear Algebra](Mathematics/README.md)
 3. [Fundamentals of Electronics Engineering](Electronics/README.md)
@@ -8,9 +11,8 @@
 5. [Professional Communication & Technical Writing](Professional-Communication/README.md)
 6. [Introduction to AI & Prompt Engineering](Introduction-to-AI/README.md)
 
-## Study workflow
-- Follow the official AKTU syllabus and complete topics unit-wise.
-- Use free Gateway Classes YouTube lectures first; use a free alternative only if a suitable Gateway lecture is unavailable.
-- Prefer the latest relevant upload, not merely the newest unrelated video.
-- Keep notes, revision points and PYQs alongside each subject.
-- Video links are external; this repository does not host copyrighted lecture files.
+## How to use this folder
+
+Start with the syllabus file and work through one unit at a time. The lecture file has YouTube links arranged by unit. Revision material and PYQs/practice questions are kept separately so they are easy to find.
+
+Gateway Classes links are listed first when a suitable free lecture is available. Older-scheme question papers are references only; check the topic against the current syllabus before using them.
