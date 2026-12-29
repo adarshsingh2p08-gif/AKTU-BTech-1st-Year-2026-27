@@ -1,6 +1,6 @@
-# Programming Languages — Important Questions with Answers
+# Programming Languages — Important Questions
 
-Selected exam-oriented questions with concise model answers, arranged by unit. These are practice priorities, not verified PYQs. Program answers show standard C/Python approaches; practise writing complete syntax by hand.
+Selected exam-oriented questions, arranged by unit. Answers are provided for theory questions; numerical answers are intentionally omitted. These are practice priorities, not verified PYQs. Program answers show standard C/Python approaches; practise writing complete syntax by hand.
 
 ## Unit 1
 
