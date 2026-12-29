@@ -1,6 +1,6 @@
-# Introduction to AI & Prompt Engineering — Important Questions with Answers
+# Introduction to AI & Prompt Engineering — Important Questions
 
-Selected exam-oriented questions with concise model answers, arranged by unit. These are practice priorities, not verified PYQs. Algorithm questions may require a worked dataset or diagram in the exam.
+Selected exam-oriented questions, arranged by unit. Answers are provided for theory questions; numerical answers are intentionally omitted. These are practice priorities, not verified PYQs. Numerical and algorithm-based questions are included for practice; numerical answers are intentionally not provided.
 
 ## Unit 1
 
@@ -28,12 +28,6 @@ Selected exam-oriented questions with concise model answers, arranged by unit. T
 
 1. **Explain K-Nearest Neighbours and solve a KNN classification problem.**
 
-   **Answer:** KNN is a supervised, instance-based algorithm. To classify a new point, calculate its distance from training points, select the (k) nearest neighbours and assign the majority class (optionally using distance-weighted voting). A common distance is Euclidean:
-   \[
-   d(x,y)=\sqrt{\sum_i(x_i-y_i)^2}.
-   \]
-   Scale features when their units differ. Choose (k) using validation; a small (k) can be noisy and a large (k) can oversmooth boundaries.
-
 2. **Explain Naïve Bayes and K-Means clustering.**
 
    **Answer:** Naïve Bayes is a probabilistic classifier based on Bayes’ theorem and assumes features are conditionally independent given the class:
@@ -43,18 +37,6 @@ Selected exam-oriented questions with concise model answers, arranged by unit. T
    K-Means is an unsupervised clustering algorithm. It selects (k) centroids, assigns each point to its nearest centroid, recomputes centroids as cluster means and repeats until assignments/centroids stabilise. Feature scaling and initial centroid choice affect results.
 
 3. **Calculate accuracy, precision, recall and F1-score from a confusion matrix.**
-
-   **Answer:** For binary classification, TP = true positives, TN = true negatives, FP = false positives and FN = false negatives:
-   \[
-   Accuracy=\frac{TP+TN}{TP+TN+FP+FN}
-   \]
-   \[
-   Precision=\frac{TP}{TP+FP},\quad Recall=\frac{TP}{TP+FN}
-   \]
-   \[
-   F1=2\frac{Precision\times Recall}{Precision+Recall}.
-   \]
-   Accuracy measures total correctness; precision measures reliability of positive predictions; recall measures how many actual positives are found.
 
 4. **Explain neural-network layers, weights and CNN layers.**
 
