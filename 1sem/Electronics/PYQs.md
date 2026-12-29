@@ -1,26 +1,13 @@
-# Fundamentals of Electronics Engineering — PYQs & Practice
+# Fundamentals of Electronics Engineering — PYQs
 
-## Important status
+**Current course code:** AEC101A / AEC201A
 
-No official AKTU end-semester PYQs for the new 2026–27 course code **AEC101A / AEC201A** are available yet in the supplied research. Do not label model papers or teacher-made question banks as official PYQs.
+No official end-semester paper for the 2026–27 syllabus is available yet. The older BEC101 paper below can be used for overlapping fundamentals only.
 
-## Previous-scheme paper mapping
+## Previous-scheme paper
 
-- **Current code:** AEC101A / AEC201A
-- **Closest older codes:** BEC101 / BEC201 / KEC101
-- **Overlap:** Units 1–3 and part of Unit 4 overlap; adders/flip-flops/PLA are additions; Unit 5 is new.
+- [Fundamentals of Electronics Engineering — BEC101 — 2022–23 (PDF)](https://www.aktuonline.com/papers/btech-1-sem-fundamentals-of-electronics-engineering-bec101-2023.pdf)
 
-Older papers can be used only for the overlapping topics. Always compare each question with the current unit-wise syllabus before practising.
+**Syllabus note:** The current syllabus has additions and a new Unit 5. Check every question against the current syllabus before practising.
 
-## Authentic old-scheme paper archives
-
-- [AcademicArk — AKTU 1st Year PYQs (2018–19 to 2025–26)](https://academicark.in/aktu-btech-1st-year-pyq/)
-- [Safa Tech Hub — 2025–26 Semester 1 scanned papers](https://safatechhub.in/btech-pyq/2025-26/semester-1/index.html)
-- [NotesHub — AKTU papers by course code](https://adityaraj3136.github.io/pyq/)
-- [AKTU Online — 1st Year PYQ archive](https://aktuonline.in/study/btech-pyqs-1st-year-subjects.html)
-
-## Practice rule
-
-Questions created for revision will be labelled **Practice / Model Questions**, never official PYQs. The repository will add verified year/session labels when actual papers are available.
-
-[Full research and mapping notes](../Research/AKTU-2026-27-Syllabus-and-YouTube-Research.md)
+[Full syllabus and resource research](../Research/AKTU-2026-27-Syllabus-and-YouTube-Research.md)
