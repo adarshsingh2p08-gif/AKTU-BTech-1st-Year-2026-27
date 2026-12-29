@@ -41,3 +41,11 @@ This repository links to publicly available resources and contains original note
 ## Contributions
 
 Keep resources organized by subject and unit. Add the source/channel name and, where possible, the upload date beside every lecture link.
+
+## 2026–27 syllabus and lecture research
+
+The detailed unit-wise syllabus, Gateway Classes one-shots, alternative teacher resources, official syllabus links, and old-scheme PYQ mapping are collected here:
+
+- [Complete 2026–27 syllabus & YouTube research](1sem/Research/AKTU-2026-27-Syllabus-and-YouTube-Research.md)
+
+Each subject folder also has its own updated `Syllabus.md`, `Lectures.md`, and `PYQs.md`. The research file was supplied via Gemini; video links and metadata should be checked against YouTube, and the AKTU portal remains authoritative for syllabus amendments.
